@@ -83,7 +83,7 @@ function App() {
       </div>
       <div className='mt-2 flex flex-col w-full'>
         <label htmlFor="email">Email</label>
-        <input type="email" name="email" id="email"  
+        <input type="text" name="email" id="email"  
         className='border border-gray-300 p-1 rounded' onChange={(e)=>handleChange(e)}/>
         <span className='text-red-500'>{error.email}</span>
       </div>
